@@ -1,13 +1,13 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom"><id>https://prostocad.com/ru/updates.xml</id><title>ProstoCAD — обновления</title>
 <link href="https://prostocad.com/ru/"/><link rel="self" href="https://prostocad.com/ru/updates.xml"/>
-<updated>2026-11-28T12:00:00Z</updated><author><name>ProstoCAD</name></author>
-<entry><id>https://prostocad.com/ru/#update-plus-0.18.4</id>
-<title>ProstoCAD 0.18.4: Починка багов в эскизах</title>
-<updated>2026-11-28T12:00:00Z</updated><link href="https://github.com/Igr11/ProstoCAD-releases/releases/tag/v0.18.4"/>
+<updated>2026-11-30T12:00:00Z</updated><author><name>ProstoCAD</name></author>
+<entry><id>https://prostocad.com/ru/#update-plus-0.18.5</id>
+<title>ProstoCAD 0.18.5: Починка багов в эскизах и 3D</title>
+<updated>2026-11-30T12:00:00Z</updated><link href="https://github.com/Igr11/ProstoCAD-releases/releases/tag/v0.18.5"/>
 <content type="html"></content></entry>
-<entry><id>https://prostocad.com/ru/#update-incad-0.18.4</id>
-<title>ProstoCAD for FreeCAD 0.18.4: Починка багов в эскизах</title>
-<updated>2026-11-28T12:00:00Z</updated><link href="https://github.com/Igr11/ProstoCAD/releases/tag/v0.18.4"/>
+<entry><id>https://prostocad.com/ru/#update-incad-0.18.5</id>
+<title>ProstoCAD for FreeCAD 0.18.5: Починка багов в эскизах и 3D</title>
+<updated>2026-11-30T12:00:00Z</updated><link href="https://github.com/Igr11/ProstoCAD/releases/tag/v0.18.5"/>
 <content type="html"></content></entry>
 </feed>
