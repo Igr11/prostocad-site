@@ -1,14 +1,16 @@
-ProstoCAD 0.18.5 — third-party software notices
+ProstoCAD 0.18.8 — third-party software notices
 
 ProstoCAD is free to use. It is built on the ProstoCAD for FreeCAD workbench (formerly InCad), open source under the GNU LGPL 2.1 or later
 at https://github.com/Igr11/ProstoCAD; its own additions (STL tools, AI link) are not open source. It bundles the open-source
 components below, unmodified as built by conda-forge (https://conda-forge.org), each under its own
-license, reproduced in full below. ProstoCAD is an independent project, not made or endorsed by the
+license, reproduced in full below. One exception, macOS only: FreeCAD's PartGui and _PartDesign modules are
+rebuilt from FreeCAD 1.1.3's source with ProstoCAD's changes (faster drawing of the part), published in full as
+ProstoCAD-0.18.8-FreeCAD-changes.patch with the release. ProstoCAD is an independent project, not made or endorsed by the
 FreeCAD project. FreeCAD is a trademark of its owners.
 
 Source code: for every component the upstream source URL (and SHA-256) and the conda-forge patches
 used are listed; each conda package (URL listed) also carries its recipe and patches in info/recipe.
-The source of every component licensed under the GPL is mirrored with the release: https://github.com/Igr11/ProstoCAD-releases/releases/tag/v0.18.5
+The source of every component licensed under the GPL is mirrored with the release: https://github.com/Igr11/ProstoCAD-releases/releases/tag/v0.18.8
 For at least three years from the date of this release we will also provide, on request, a copy of
 the complete corresponding source code of any GPL or LGPL component listed here, for no more than the
 cost of physically performing the distribution: ask at https://github.com/Igr11/ProstoCAD/issues
@@ -673,6 +675,7 @@ freecad 1.1.3 — LGPL-2.1-or-later — macOS + Windows
   source: https://github.com/FreeCAD/FreeCAD
   source: https://wiki.freecad.org/Main_Page
   conda-forge patches: boost184_coin_intrusive_ptr.patch, osx_arm64_cross_compiling.patch
+  ProstoCAD's changes (macOS, PartGui and _PartDesign only): ProstoCAD-0.18.8-FreeCAD-changes.patch
   conda package: https://conda.anaconda.org/conda-forge/osx-arm64/freecad-1.1.3-py311h7740527_0.conda
 
 ----- LICENSE -----
