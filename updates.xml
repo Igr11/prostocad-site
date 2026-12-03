@@ -1,13 +1,13 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom"><id>https://prostocad.com/updates.xml</id><title>ProstoCAD — updates</title>
 <link href="https://prostocad.com/"/><link rel="self" href="https://prostocad.com/updates.xml"/>
-<updated>2026-12-02T12:00:00Z</updated><author><name>ProstoCAD</name></author>
-<entry><id>https://prostocad.com/#update-plus-0.18.7</id>
-<title>ProstoCAD 0.18.7: Minor improvements and bug fixes</title>
-<updated>2026-12-02T12:00:00Z</updated><link href="https://github.com/Igr11/ProstoCAD-releases/releases/tag/v0.18.7"/>
+<updated>2026-12-03T12:00:00Z</updated><author><name>ProstoCAD</name></author>
+<entry><id>https://prostocad.com/#update-plus-0.18.8</id>
+<title>ProstoCAD 0.18.8: Drawings: projected views, callouts, threads by the standard, hidden lines</title>
+<updated>2026-12-03T12:00:00Z</updated><link href="https://github.com/Igr11/ProstoCAD-releases/releases/tag/v0.18.8"/>
 <content type="html"></content></entry>
-<entry><id>https://prostocad.com/#update-incad-0.18.7</id>
-<title>ProstoCAD for FreeCAD 0.18.7: Minor improvements and bug fixes</title>
-<updated>2026-12-02T12:00:00Z</updated><link href="https://github.com/Igr11/ProstoCAD/releases/tag/v0.18.7"/>
+<entry><id>https://prostocad.com/#update-incad-0.18.8</id>
+<title>ProstoCAD for FreeCAD 0.18.8: Minor improvements and bug fixes</title>
+<updated>2026-12-03T12:00:00Z</updated><link href="https://github.com/Igr11/ProstoCAD/releases/tag/v0.18.8"/>
 <content type="html"></content></entry>
 </feed>
