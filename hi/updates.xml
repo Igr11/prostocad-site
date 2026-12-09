@@ -1,13 +1,13 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom"><id>https://prostocad.com/hi/updates.xml</id><title>ProstoCAD और InCad — अपडेट</title>
 <link href="https://prostocad.com/hi/"/><link rel="self" href="https://prostocad.com/hi/updates.xml"/>
-<updated>2026-12-03T12:00:00Z</updated><author><name>ProstoCAD</name></author>
-<entry><id>https://prostocad.com/hi/#update-plus-0.18.9</id>
-<title>ProstoCAD 0.18.9: सेटिंग्स में छोटे सुधार</title>
-<updated>2026-12-03T12:00:00Z</updated><link href="https://github.com/Igr11/ProstoCAD-releases/releases/tag/v0.18.9"/>
+<updated>2026-12-09T12:00:00Z</updated><author><name>ProstoCAD</name></author>
+<entry><id>https://prostocad.com/hi/#update-plus-0.18.10</id>
+<title>ProstoCAD 0.18.10: छोटे सुधार और बग फ़िक्स</title>
+<updated>2026-12-09T12:00:00Z</updated><link href="https://github.com/Igr11/ProstoCAD-releases/releases/tag/v0.18.10"/>
 <content type="html"></content></entry>
-<entry><id>https://prostocad.com/hi/#update-incad-0.18.9</id>
-<title>ProstoCAD for FreeCAD 0.18.9: छोटे सुधार और बग फ़िक्स</title>
-<updated>2026-12-03T12:00:00Z</updated><link href="https://github.com/Igr11/ProstoCAD/releases/tag/v0.18.9"/>
+<entry><id>https://prostocad.com/hi/#update-incad-0.18.10</id>
+<title>ProstoCAD for FreeCAD 0.18.10: छोटे सुधार और बग फ़िक्स</title>
+<updated>2026-12-09T12:00:00Z</updated><link href="https://github.com/Igr11/ProstoCAD/releases/tag/v0.18.10"/>
 <content type="html"></content></entry>
 </feed>
