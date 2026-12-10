@@ -22,7 +22,7 @@
 <meta property="og:image" content="https://prostocad.com/og.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="../icon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="../style.css?v=0baa9721">
+<link rel="stylesheet" href="../style.css?v=86315c61">
 <script>document.documentElement.classList.add("js")</script>
 <script data-goatcounter="https://prostocad.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </head>
@@ -34,6 +34,7 @@
     <a href="#updates">Neuigkeiten</a>
     <a href="#docs">Dokumentation</a>
     <a href="#requirements">Anforderungen</a>
+    <a href="#addon">FreeCAD-Addon</a>
     <a href="#faq">FAQ</a>
     <a href="#contact">Kontakt</a>
   </nav>
@@ -42,8 +43,8 @@
     <a class="btn primary small" href="#download"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.5v11m0 0-4.5-4.5m4.5 4.5 4.5-4.5M4.5 15.5v3a2 2 0 0 0 2 2h11a2 2 0 0 0 2-2v-3"/></svg><span>Download</span></a>
   </div>
 </div></header>
-<div class="newsbar"><div class="wrap"><a href="#updates"><span class="tag-new">Neu</span><span class="what"><b>ProstoCAD 0.18.12</b> — Änderungen im dunklen Design</span><span class="go">Was sich geändert hat →</span></a></div></div>
-<div class="notice"><div class="wrap"><p>Liebe Nutzerinnen und Nutzer! ProstoCAD 0.18 ist erschienen: Die Skizze ist jetzt ProstoCADs eigene, und die Funktionsfenster sind neu.<br>Eine neue Version von ProstoCAD mit einem komplett neu gebauten Kern, die nicht mehr an FreeCAD gebunden ist, wird für die Veröffentlichung vorbereitet.<br>Fehlerbehebung und Pflege der aktuellen Version auf Mac und Windows gehen weiter und werden auch künftig weitergehen.</p></div></div>
+<div class="newsbar"><div class="wrap"><a href="#updates"><span class="tag-new">Neu</span><span class="what"><b>ProstoCAD for FreeCAD 0.18.12</b> — Dunkles Design unter Windows; ein bekannter Konflikt mit dem Addon Nxt</span><span class="go">Was sich geändert hat →</span></a></div></div>
+<div class="notice"><div class="wrap"><p>Liebe Nutzerinnen und Nutzer! ProstoCAD 0.18 ist erschienen: Die Skizze ist jetzt ProstoCADs eigene, und die Funktionsfenster sind neu.<br>Eine neue Version von ProstoCAD mit einem komplett neu gebauten Kern, die nicht mehr an FreeCAD gebunden ist, wird für die Veröffentlichung vorbereitet.<br>Fehlerbehebung und Pflege der aktuellen Version in allen drei Varianten (Mac, Windows und das FreeCAD-Addon) gehen weiter und werden auch künftig weitergehen.</p></div></div>
 
 <main id="top">
 <div class="hero"><div class="wrap">
@@ -64,7 +65,7 @@
     </div>
     <div class="window"><div class="bar"><i></i><i></i><i></i></div><div class=""><a class="zoom" href="../img/hero.webp?v=947d2b0a"><img src="../img/hero.webp?v=947d2b0a" alt="Das Fenster von ProstoCAD: Menüband, Modellbrowser, Parameter und ein Bauteil" width="1800" height="963" loading="lazy" decoding="async"></a></div></div>
   </div>
-  <p class="real"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.2 4.2L19 7"/></svg>Alle Screenshots auf dieser Website sind echt: Sie wurden in ProstoCAD erstellt.</p>
+  <p class="real"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.2 4.2L19 7"/></svg>Alle Screenshots auf dieser Website sind echt: Sie wurden in ProstoCAD und im InCad-Addon erstellt.</p>
 
   <div class="feats" id="features">
     <div class="box feat"><div class="ico"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.8 20.5 7.5v9L12 21.2 3.5 16.5v-9z"/><path d="M3.5 7.5 12 12.2l8.5-4.7M12 12.2v9"/></svg></div><div><h3>Parametrisches Modellieren</h3>
@@ -209,19 +210,43 @@
     </div>
   </div>
 
+  <div class="box addon" id="addon">
+    <div class="boxhead"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M10 3.5a2 2 0 0 1 4 0V5h3.5A1.5 1.5 0 0 1 19 6.5V10h-1.5a2 2 0 0 0 0 4H19v3.5a1.5 1.5 0 0 1-1.5 1.5H14v-1.5a2 2 0 0 0-4 0V19H6.5A1.5 1.5 0 0 1 5 17.5V14h1.5a2 2 0 0 0 0-4H5V6.5A1.5 1.5 0 0 1 6.5 5H10z"/></svg><div><p class="kicker">Für FreeCAD-Nutzer</p>
+      <h3>InCad – das Addon für FreeCAD</h3>
+      <p class="slogan">Für alle, die FreeCAD nach Jahren in einem anderen CAD geöffnet haben.</p></div></div>
+    <div class="sorry"><p>Entschuldigung für die Umstände: Einige Tage lang war das Addon nicht auf dieser Website. In manchen FreeCAD-Installationen war sein Menüband leer, und das Fenster zuckte; die Ursache war ein anderes FreeCAD-Addon, Nxt, das die Werkzeugleisten und das Aussehen von FreeCAD umbaut.<br><b>ProstoCAD for FreeCAD funktioniert nicht zusammen mit dem Addon Nxt. Um es zu nutzen, entfernen Sie Nxt (Tools ▸ Addon Manager ▸ Nxt ▸ Uninstall, oder löschen Sie den Ordner Nxt im Mod-Ordner von FreeCAD) und starten Sie FreeCAD neu.</b></p></div>
+    <div class="addon-body">
+      <div>
+        <p>Sie haben schon FreeCAD 1.1? InCad fügt dieselben parametrischen Werkzeuge als Workbench hinzu: das Menüband, den Modellbrowser, Feature-Dialoge, Baugruppen. Kostenlos, und Ihre Dateien bleiben normale .FCStd-Dateien. Die STL-Werkzeuge und Connect AI gibt es nur in ProstoCAD.</p>
+        <p class="back">Ein Klick auf <b>Return to FreeCAD</b>, und Sie sind zurück in der gewohnten Oberfläche von FreeCAD.</p>
+        <a class="new-note" href="#gears"><img src="../img/gears_addon.webp?v=58e76195" alt="Ein Zahnradpaar, erstellt mit Spur Gears" width="600" height="396" loading="lazy" decoding="async"><span><span class="tag-new">Endlich</span>Zahnräder und Schneckengetriebe gibt es jetzt auch im Addon, ab Version 0.11.</span></a>
+        <p class="note">FreeCAD 1.1 (getestet mit 1.1.3) · macOS auf Apple Silicon oder Windows 10 / 11 x64</p>
+        <p class="note">Mac: Installation über den Addon Manager von FreeCAD, die Schritte stehen in README.txt im ZIP. Windows: entpacken und <code>install.bat</code> starten.</p>
+      </div>
+      <div class="addon-dl">
+        <a class="btn primary" href="https://github.com/Igr11/ProstoCAD/releases/download/v0.18.12/ProstoCAD-FreeCAD-0.18.12-2026-12-11-1c2186e-macOS-arm64.zip" data-goatcounter-click="download-addon-mac" data-goatcounter-title="ProstoCAD-FreeCAD-0.18.12-2026-12-11-1c2186e-macOS-arm64.zip"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.5v11m0 0-4.5-4.5m4.5 4.5 4.5-4.5M4.5 15.5v3a2 2 0 0 0 2 2h11a2 2 0 0 0 2-2v-3"/></svg><span>Addon für Mac<small>ZIP · 9 MB</small></span></a>
+        <a class="btn outline" href="https://github.com/Igr11/ProstoCAD/releases/download/v0.18.12/ProstoCAD-FreeCAD-0.18.12-2026-12-11-1c2186e-Windows-x64.zip" data-goatcounter-click="download-addon-win" data-goatcounter-title="ProstoCAD-FreeCAD-0.18.12-2026-12-11-1c2186e-Windows-x64.zip"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.5v11m0 0-4.5-4.5m4.5 4.5 4.5-4.5M4.5 15.5v3a2 2 0 0 0 2 2h11a2 2 0 0 0 2-2v-3"/></svg><span>Addon für Windows<small>ZIP · 9 MB</small></span></a>
+        <p class="note">Version 0.18.12 · <a href="https://github.com/Igr11/ProstoCAD/releases">Alle InCad-Releases</a></p>
+      </div>
+    </div>
+    <div class="fresh"><svg class="buddy" viewBox="0 0 64 64" aria-hidden="true"><g class="gear"><rect x="27.5" y="3" width="9" height="13" rx="2" transform="rotate(0 32 32)"/><rect x="27.5" y="3" width="9" height="13" rx="2" transform="rotate(45 32 32)"/><rect x="27.5" y="3" width="9" height="13" rx="2" transform="rotate(90 32 32)"/><rect x="27.5" y="3" width="9" height="13" rx="2" transform="rotate(135 32 32)"/><rect x="27.5" y="3" width="9" height="13" rx="2" transform="rotate(180 32 32)"/><rect x="27.5" y="3" width="9" height="13" rx="2" transform="rotate(225 32 32)"/><rect x="27.5" y="3" width="9" height="13" rx="2" transform="rotate(270 32 32)"/><rect x="27.5" y="3" width="9" height="13" rx="2" transform="rotate(315 32 32)"/><circle cx="32" cy="32" r="20"/><circle class="hub" cx="32" cy="32" r="16"/></g><g class="face"><ellipse class="eye" cx="26" cy="29" rx="2.4" ry="3.2"/><ellipse class="eye wink" cx="38" cy="29" rx="2.4" ry="3.2"/><circle class="cheek" cx="22.5" cy="35" r="2.2"/><circle class="cheek" cx="41.5" cy="35" r="2.2"/><path class="smile" d="M26 36.5 q6 6 12 0"/></g></svg><p>Schauen Sie oft vorbei: InCad wird fast jeden Tag besser, und vielleicht wartet schon eine neue Version auf Sie.</p></div>
+  </div>
 </div></div>
 
 <section id="updates"><div class="wrap">
   <div class="head">
     <p class="kicker">Neuigkeiten</p>
     <h2>Was ist neu in ProstoCAD und InCad</h2>
-    <p>Die neueste Version: was hinzugekommen ist und was behoben wurde. Ältere Versionen gibt es auf GitHub: <a href="https://github.com/Igr11/ProstoCAD-releases/releases">ProstoCAD</a>.</p>
+    <p>Die jeweils neueste Version: was hinzugekommen ist und was behoben wurde. Ältere Versionen gibt es auf GitHub: <a href="https://github.com/Igr11/ProstoCAD-releases/releases">ProstoCAD</a>, <a href="https://github.com/Igr11/ProstoCAD/releases">ProstoCAD for FreeCAD</a>.</p>
   </div>
-  <div class="upd-grid"><article class="box upd" id="update-plus-0.18.12">
+  <div class="upd-grid"><article class="box upd" id="update-incad-0.18.12">
+      <p class="upd-head"><span class="prod incad">ProstoCAD for FreeCAD</span><b>0.18.12</b><time datetime="2026-12-11">11. Dezember 2026</time></p>
+      <h3>Dunkles Design unter Windows; ein bekannter Konflikt mit dem Addon Nxt</h3>
+      <a class="more" href="https://github.com/Igr11/ProstoCAD/releases/tag/v0.18.12">Versionshinweise auf GitHub →</a></article><article class="box upd" id="update-plus-0.18.12">
       <p class="upd-head"><span class="prod plus">ProstoCAD</span><b>0.18.12</b><time datetime="2026-12-10">10. Dezember 2026</time></p>
       <h3>Änderungen im dunklen Design</h3>
       <a class="more" href="https://github.com/Igr11/ProstoCAD-releases/releases/tag/v0.18.12">Versionshinweise auf GitHub →</a></article></div>
-  <p class="follow"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 16.5V11a6 6 0 0 1 12 0v5.5l1.5 2h-15z"/><path d="M10 20.5a2 2 0 0 0 4 0"/></svg><span>Von neuen Versionen erfahren: Fügen Sie den <a href="updates.xml">Update-Feed</a> (RSS / Atom) zu einem Feed-Reader hinzu, oder klicken Sie auf GitHub bei <a href="https://github.com/Igr11/ProstoCAD-releases">ProstoCAD</a> auf Watch ▸ Custom ▸ Releases.</span></p>
+  <p class="follow"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 16.5V11a6 6 0 0 1 12 0v5.5l1.5 2h-15z"/><path d="M10 20.5a2 2 0 0 0 4 0"/></svg><span>Von neuen Versionen erfahren: Fügen Sie den <a href="updates.xml">Update-Feed</a> (RSS / Atom) zu einem Feed-Reader hinzu, oder klicken Sie auf GitHub bei <a href="https://github.com/Igr11/ProstoCAD-releases">ProstoCAD</a> und <a href="https://github.com/Igr11/ProstoCAD">ProstoCAD for FreeCAD</a> auf Watch ▸ Custom ▸ Releases.</span></p>
 </div></section>
 
 <section class="alt" id="workflow"><div class="wrap">
@@ -578,16 +603,17 @@
   <div>
     <h3>Kontakt</h3>
     <p>Fragen und Fehlerberichte: <a href="https://github.com/Igr11/ProstoCAD/issues">GitHub Issues</a> (InCad, die Workbench, auf der ProstoCAD aufbaut). Bitte das Protokoll anhängen – Kapitel 11 des Handbuchs.</p>
+    <p>Dieselben Werkzeuge für ein installiertes FreeCAD: die <a href="https://github.com/Igr11/ProstoCAD">InCad-Workbench</a>.</p>
   </div>
   <div>
     <p>ProstoCAD baut auf <a href="https://www.freecad.org">FreeCAD</a>, Open CASCADE und Qt auf. Es ist ein unabhängiges Projekt, nicht vom FreeCAD-Team.</p>
-    <p>Alle Screenshots auf dieser Website sind echt: Sie wurden in ProstoCAD erstellt.</p>
+    <p>Alle Screenshots auf dieser Website sind echt: Sie wurden in ProstoCAD und im InCad-Addon erstellt.</p>
     <p>Diese Seite setzt keine Cookies und zeigt keine Werbung. Besuche werden anonym gezählt, nur für die Statistik (GoatCounter), ohne persönliche Daten.</p>
     <p><a href="../licenses/">Lizenzen und Quellcode</a> · die Workbench InCad ist Open Source (LGPL 2.1 oder neuer)</p>
   </div>
 </div></footer>
 
 <dialog id="lb"><img alt=""></dialog>
-<script src="../app.js?v=0baa9721" defer></script>
+<script src="../app.js?v=86315c61" defer></script>
 </body>
 </html>

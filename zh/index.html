@@ -22,7 +22,7 @@
 <meta property="og:image" content="https://prostocad.com/og.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="../icon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="../style.css?v=0baa9721">
+<link rel="stylesheet" href="../style.css?v=86315c61">
 <script>document.documentElement.classList.add("js")</script>
 <script data-goatcounter="https://prostocad.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </head>
@@ -34,6 +34,7 @@
     <a href="#updates">更新</a>
     <a href="#docs">文档</a>
     <a href="#requirements">系统要求</a>
+    <a href="#addon">FreeCAD 插件</a>
     <a href="#faq">FAQ</a>
     <a href="#contact">联系</a>
   </nav>
@@ -42,8 +43,8 @@
     <a class="btn primary small" href="#download"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.5v11m0 0-4.5-4.5m4.5 4.5 4.5-4.5M4.5 15.5v3a2 2 0 0 0 2 2h11a2 2 0 0 0 2-2v-3"/></svg><span>下载</span></a>
   </div>
 </div></header>
-<div class="newsbar"><div class="wrap"><a href="#updates"><span class="tag-new">新</span><span class="what"><b>ProstoCAD 0.18.12</b> — 深色主题的改动</span><span class="go">更新内容 →</span></a></div></div>
-<div class="notice"><div class="wrap"><p>亲爱的用户！ProstoCAD 0.18 已发布：草图现在是 ProstoCAD 自己的，特征窗口也是全新的。<br>新版 ProstoCAD 正在准备发布，它的内核完全重建，不再依赖 FreeCAD。<br>当前版本在 Mac 和 Windows 上的错误修复和维护仍在继续，并将一直继续下去。</p></div></div>
+<div class="newsbar"><div class="wrap"><a href="#updates"><span class="tag-new">新</span><span class="what"><b>ProstoCAD for FreeCAD 0.18.12</b> — Windows 上的深色主题；与 Nxt 插件的已知冲突</span><span class="go">更新内容 →</span></a></div></div>
+<div class="notice"><div class="wrap"><p>亲爱的用户！ProstoCAD 0.18 已发布：草图现在是 ProstoCAD 自己的，特征窗口也是全新的。<br>新版 ProstoCAD 正在准备发布，它的内核完全重建，不再依赖 FreeCAD。<br>当前版本的三种形式（Mac、Windows 和 FreeCAD 插件）的错误修复和维护仍在继续，并将一直继续下去。</p></div></div>
 
 <main id="top">
 <div class="hero"><div class="wrap">
@@ -64,7 +65,7 @@
     </div>
     <div class="window"><div class="bar"><i></i><i></i><i></i></div><div class=""><a class="zoom" href="../img/hero.webp?v=947d2b0a"><img src="../img/hero.webp?v=947d2b0a" alt="ProstoCAD 窗口：功能区、模型浏览器、参数表和一个零件" width="1800" height="963" loading="lazy" decoding="async"></a></div></div>
   </div>
-  <p class="real"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.2 4.2L19 7"/></svg>本网站上的所有截图都是真实的：均在 ProstoCAD 中制作。</p>
+  <p class="real"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.2 4.2L19 7"/></svg>本网站上的所有截图都是真实的：均在 ProstoCAD 和 InCad 插件中制作。</p>
 
   <div class="feats" id="features">
     <div class="box feat"><div class="ico"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.8 20.5 7.5v9L12 21.2 3.5 16.5v-9z"/><path d="M3.5 7.5 12 12.2l8.5-4.7M12 12.2v9"/></svg></div><div><h3>参数化建模</h3>
@@ -209,19 +210,43 @@
     </div>
   </div>
 
+  <div class="box addon" id="addon">
+    <div class="boxhead"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M10 3.5a2 2 0 0 1 4 0V5h3.5A1.5 1.5 0 0 1 19 6.5V10h-1.5a2 2 0 0 0 0 4H19v3.5a1.5 1.5 0 0 1-1.5 1.5H14v-1.5a2 2 0 0 0-4 0V19H6.5A1.5 1.5 0 0 1 5 17.5V14h1.5a2 2 0 0 0 0-4H5V6.5A1.5 1.5 0 0 1 6.5 5H10z"/></svg><div><p class="kicker">面向 FreeCAD 用户</p>
+      <h3>InCad — FreeCAD 插件</h3>
+      <p class="slogan">献给用了多年其他 CAD、刚打开 FreeCAD 的你。</p></div></div>
+    <div class="sorry"><p>抱歉给您带来不便：这个插件曾有几天不在本网站上。在部分 FreeCAD 安装中，它的功能区是空的，窗口还会跳动；原因是另一个 FreeCAD 插件 Nxt，它会重建 FreeCAD 的工具栏和外观。<br><b>ProstoCAD for FreeCAD 不能与 Nxt 插件一起使用。要使用它，请卸载 Nxt（Tools ▸ Addon Manager ▸ Nxt ▸ Uninstall，或删除 FreeCAD 的 Mod 文件夹中的 Nxt 文件夹），然后重新启动 FreeCAD。</b></p></div>
+    <div class="addon-body">
+      <div>
+        <p>已经装了 FreeCAD 1.1？InCad 以工作台的形式为它加入同样的参数化工具：功能区、模型浏览器、特征对话框、装配体。免费，文件仍是普通的 .FCStd。STL 工具和 Connect AI 仅在 ProstoCAD 中提供。</p>
+        <p class="back">只需一个按钮 <b>Return to FreeCAD</b>，即可回到原生的 FreeCAD 界面。</p>
+        <a class="new-note" href="#gears"><img src="../img/gears_addon.webp?v=58e76195" alt="用 Spur Gears 制作的一对齿轮" width="600" height="396" loading="lazy" decoding="async"><span><span class="tag-new">终于来了</span>从 0.11 版起，插件中也有齿轮和蜗杆传动了。</span></a>
+        <p class="note">FreeCAD 1.1（已在 1.1.3 上测试）· Apple 芯片的 macOS 或 Windows 10 / 11 x64</p>
+        <p class="note">Mac：通过 FreeCAD 的 Addon Manager 安装，步骤见 ZIP 中的 README.txt。Windows：解压后运行 <code>install.bat</code>。</p>
+      </div>
+      <div class="addon-dl">
+        <a class="btn primary" href="https://github.com/Igr11/ProstoCAD/releases/download/v0.18.12/ProstoCAD-FreeCAD-0.18.12-2026-12-11-1c2186e-macOS-arm64.zip" data-goatcounter-click="download-addon-mac" data-goatcounter-title="ProstoCAD-FreeCAD-0.18.12-2026-12-11-1c2186e-macOS-arm64.zip"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.5v11m0 0-4.5-4.5m4.5 4.5 4.5-4.5M4.5 15.5v3a2 2 0 0 0 2 2h11a2 2 0 0 0 2-2v-3"/></svg><span>Mac 版插件<small>ZIP · 9 MB</small></span></a>
+        <a class="btn outline" href="https://github.com/Igr11/ProstoCAD/releases/download/v0.18.12/ProstoCAD-FreeCAD-0.18.12-2026-12-11-1c2186e-Windows-x64.zip" data-goatcounter-click="download-addon-win" data-goatcounter-title="ProstoCAD-FreeCAD-0.18.12-2026-12-11-1c2186e-Windows-x64.zip"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.5v11m0 0-4.5-4.5m4.5 4.5 4.5-4.5M4.5 15.5v3a2 2 0 0 0 2 2h11a2 2 0 0 0 2-2v-3"/></svg><span>Windows 版插件<small>ZIP · 9 MB</small></span></a>
+        <p class="note">版本 0.18.12 · <a href="https://github.com/Igr11/ProstoCAD/releases">InCad 所有版本</a></p>
+      </div>
+    </div>
+    <div class="fresh"><svg class="buddy" viewBox="0 0 64 64" aria-hidden="true"><g class="gear"><rect x="27.5" y="3" width="9" height="13" rx="2" transform="rotate(0 32 32)"/><rect x="27.5" y="3" width="9" height="13" rx="2" transform="rotate(45 32 32)"/><rect x="27.5" y="3" width="9" height="13" rx="2" transform="rotate(90 32 32)"/><rect x="27.5" y="3" width="9" height="13" rx="2" transform="rotate(135 32 32)"/><rect x="27.5" y="3" width="9" height="13" rx="2" transform="rotate(180 32 32)"/><rect x="27.5" y="3" width="9" height="13" rx="2" transform="rotate(225 32 32)"/><rect x="27.5" y="3" width="9" height="13" rx="2" transform="rotate(270 32 32)"/><rect x="27.5" y="3" width="9" height="13" rx="2" transform="rotate(315 32 32)"/><circle cx="32" cy="32" r="20"/><circle class="hub" cx="32" cy="32" r="16"/></g><g class="face"><ellipse class="eye" cx="26" cy="29" rx="2.4" ry="3.2"/><ellipse class="eye wink" cx="38" cy="29" rx="2.4" ry="3.2"/><circle class="cheek" cx="22.5" cy="35" r="2.2"/><circle class="cheek" cx="41.5" cy="35" r="2.2"/><path class="smile" d="M26 36.5 q6 6 12 0"/></g></svg><p>欢迎常来看看：InCad 几乎每天都在变得更好，也许新版本已经在等你了。</p></div>
+  </div>
 </div></div>
 
 <section id="updates"><div class="wrap">
   <div class="head">
     <p class="kicker">更新</p>
     <h2>ProstoCAD 和 InCad 有什么新内容</h2>
-    <p>最新版本：新增了什么，修复了什么。更早的版本在 GitHub 上：<a href="https://github.com/Igr11/ProstoCAD-releases/releases">ProstoCAD</a>。</p>
+    <p>每个程序的最新版本：新增了什么，修复了什么。更早的版本在 GitHub 上：<a href="https://github.com/Igr11/ProstoCAD-releases/releases">ProstoCAD</a>、<a href="https://github.com/Igr11/ProstoCAD/releases">ProstoCAD for FreeCAD</a>。</p>
   </div>
-  <div class="upd-grid"><article class="box upd" id="update-plus-0.18.12">
+  <div class="upd-grid"><article class="box upd" id="update-incad-0.18.12">
+      <p class="upd-head"><span class="prod incad">ProstoCAD for FreeCAD</span><b>0.18.12</b><time datetime="2026-12-11">2026 年 12 月 11 日</time></p>
+      <h3>Windows 上的深色主题；与 Nxt 插件的已知冲突</h3>
+      <a class="more" href="https://github.com/Igr11/ProstoCAD/releases/tag/v0.18.12">GitHub 上的发布说明 →</a></article><article class="box upd" id="update-plus-0.18.12">
       <p class="upd-head"><span class="prod plus">ProstoCAD</span><b>0.18.12</b><time datetime="2026-12-10">2026 年 12 月 10 日</time></p>
       <h3>深色主题的改动</h3>
       <a class="more" href="https://github.com/Igr11/ProstoCAD-releases/releases/tag/v0.18.12">GitHub 上的发布说明 →</a></article></div>
-  <p class="follow"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 16.5V11a6 6 0 0 1 12 0v5.5l1.5 2h-15z"/><path d="M10 20.5a2 2 0 0 0 4 0"/></svg><span>获取新版本消息：把<a href="updates.xml">更新订阅</a>（RSS / Atom）添加到任意阅读器，或在 GitHub 上为 <a href="https://github.com/Igr11/ProstoCAD-releases">ProstoCAD</a> 点击 Watch ▸ Custom ▸ Releases。</span></p>
+  <p class="follow"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 16.5V11a6 6 0 0 1 12 0v5.5l1.5 2h-15z"/><path d="M10 20.5a2 2 0 0 0 4 0"/></svg><span>获取新版本消息：把<a href="updates.xml">更新订阅</a>（RSS / Atom）添加到任意阅读器，或在 GitHub 上为 <a href="https://github.com/Igr11/ProstoCAD-releases">ProstoCAD</a> 和 <a href="https://github.com/Igr11/ProstoCAD">ProstoCAD for FreeCAD</a> 点击 Watch ▸ Custom ▸ Releases。</span></p>
 </div></section>
 
 <section class="alt" id="workflow"><div class="wrap">
@@ -578,16 +603,17 @@
   <div>
     <h3>联系</h3>
     <p>问题和错误报告：<a href="https://github.com/Igr11/ProstoCAD/issues">GitHub issues</a>（InCad，ProstoCAD 所基于的工作台）。请附上日志——见手册第 11 章。</p>
+    <p>已安装 FreeCAD？同样的工具也有工作台版本：<a href="https://github.com/Igr11/ProstoCAD">InCad 工作台</a>。</p>
   </div>
   <div>
     <p>ProstoCAD 基于 <a href="https://www.freecad.org">FreeCAD</a>、Open CASCADE 和 Qt 构建。这是一个独立项目，并非 FreeCAD 团队出品。</p>
-    <p>本网站上的所有截图都是真实的：均在 ProstoCAD 中制作。</p>
+    <p>本网站上的所有截图都是真实的：均在 ProstoCAD 和 InCad 插件中制作。</p>
     <p>本网站不使用 Cookie，也不显示广告。访问仅为统计而匿名计数（GoatCounter），不收集个人数据。</p>
     <p><a href="../licenses/">许可证与源代码</a> · InCad 工作台为开源软件（LGPL 2.1 或更高版本）</p>
   </div>
 </div></footer>
 
 <dialog id="lb"><img alt=""></dialog>
-<script src="../app.js?v=0baa9721" defer></script>
+<script src="../app.js?v=86315c61" defer></script>
 </body>
 </html>
