@@ -4,9 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>ProstoCAD — бесплатная параметрическая САПР для 3D-печати, с инструментами STL и ИИ</title>
-<meta name="description" content="ProstoCAD: параметрические детали и сборки на движке FreeCAD 1.1.3. Программа для Mac и сборка для Windows, инструменты STL и встроенная связь с ИИ (Claude Code, Codex, Gemini CLI, Antigravity CLI).">
+<meta name="description" content="Новое: ProstoCAD 0.20 для Windows — экспериментальная версия на собственном движке, без FreeCAD. ProstoCAD: параметрические детали и сборки на движке FreeCAD 1.1.3. Программа для Mac и сборка для Windows, инструменты STL и встроенная связь с ИИ (Claude Code, Codex, Gemini CLI, Antigravity CLI).">
 <meta property="og:title" content="ProstoCAD">
-<meta property="og:description" content="ProstoCAD: параметрические детали и сборки на движке FreeCAD 1.1.3. Программа для Mac и сборка для Windows, инструменты STL и встроенная связь с ИИ (Claude Code, Codex, Gemini CLI, Antigravity CLI).">
+<meta property="og:description" content="Новое: ProstoCAD 0.20 для Windows — экспериментальная версия на собственном движке, без FreeCAD. ProstoCAD: параметрические детали и сборки на движке FreeCAD 1.1.3. Программа для Mac и сборка для Windows, инструменты STL и встроенная связь с ИИ (Claude Code, Codex, Gemini CLI, Antigravity CLI).">
 <meta property="og:type" content="website">
 <meta name="theme-color" content="#0a111c">
 <meta name="msvalidate.01" content="499B6EF04BFF810C76A070A973326980">
@@ -22,7 +22,7 @@
 <meta property="og:image" content="https://prostocad.com/og.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="../icon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="../style.css?v=86315c61">
+<link rel="stylesheet" href="../style.css?v=14e104de">
 <script>document.documentElement.classList.add("js")</script>
 <script data-goatcounter="https://prostocad.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </head>
@@ -43,15 +43,53 @@
     <a class="btn primary small" href="#download"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.5v11m0 0-4.5-4.5m4.5 4.5 4.5-4.5M4.5 15.5v3a2 2 0 0 0 2 2h11a2 2 0 0 0 2-2v-3"/></svg><span>Скачать</span></a>
   </div>
 </div></header>
+<div class="topver"><div class="wrap">
+  <div class="box newver" id="v020">
+    <div class="boxhead"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.5v11m0 0-4.5-4.5m4.5 4.5 4.5-4.5M4.5 15.5v3a2 2 0 0 0 2 2h11a2 2 0 0 0 2-2v-3"/></svg><div><p class="kicker">Экспериментальная версия</p>
+      <h3>ProstoCAD 0.20 для Windows</h3>
+      <p class="slogan">Новый ProstoCAD на собственном движке, уже без FreeCAD.</p></div>
+      <div class="addon-dl topdl">
+        <a class="btn primary" href="https://github.com/Igr11/ProstoCAD-releases/releases/download/v0.20.0/ProstoCAD-0.20.0-windows-x64.zip" data-goatcounter-click="download-020-win" data-goatcounter-title="ProstoCAD-0.20.0-windows-x64.zip"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.5v11m0 0-4.5-4.5m4.5 4.5 4.5-4.5M4.5 15.5v3a2 2 0 0 0 2 2h11a2 2 0 0 0 2-2v-3"/></svg><span>Скачать для Windows<small>ZIP · 109 MB</small></span></a>
+        <p class="note">Версия 0.20.0 · экспериментальная</p>
+        <p class="note"><a href="../files/ProstoCAD-0.20-manual_ru.pdf">Руководство для 0.20 (PDF)</a></p>
+      </div>
+    </div>
+    <div class="topbody">
+        <p class="warn"><b>Эта сборка экспериментальная: возможны ошибки.</b> Сообщения об ошибках приветствуются: в программе Settings ▸ Other ▸ Report a Bug или здесь, на сайте, — <a href='#solo'>ссылка внизу страницы</a>.</p>
+        <p class="lbl">Что в ней нового</p>
+        <ul class="newlist">
+          <li>Чертежи деталей и сборок</li>
+          <li>Крепёж: болты, гайки и шайбы подбираются по отверстию</li>
+          <li>Спецификации в чертежах</li>
+          <li>Много места на экране для модели</li>
+          <li>STL в STEP: возможно, лучшая конвертация среди бесплатных САПР</li>
+          <li>Полученный STEP можно «отполировать» полуавтоматически — инструментом Fit Surface</li>
+          <li>Импорт SVG в эскиз с масштабированием по точному размеру</li>
+          <li>Boolean (Combine) с зазором: вырез под другую деталь сразу с зазором для печати или сборки</li>
+        </ul>
+        <p class="tip020"><b>Где лента?</b> Она спрятана, чтобы модели было больше места. Подведите мышь к верхнему краю окна — лента выедет сверху. Чтобы она была видна всегда: Settings ▸ Hide Ribbon — снять галочку.</p>
+        <div class="rib020">
+          <figure><div class="shot"><a class="zoom" href="../img/ribbon_hidden.webp?v=f40a5449"><img src="../img/ribbon_hidden.webp?v=f40a5449" alt="Лента спрятана: всё окно — под модель" width="1200" height="720" loading="lazy" decoding="async"></a></div><figcaption>Лента спрятана: всё окно — под модель</figcaption></figure>
+          <figure><div class="shot"><a class="zoom" href="../img/ribbon_down.webp?v=aac0f3bb"><img src="../img/ribbon_down.webp?v=aac0f3bb" alt="Мышь у верхнего края — лента выехала" width="1200" height="720" loading="lazy" decoding="async"></a></div><figcaption>Мышь у верхнего края — лента выехала</figcaption></figure>
+        </div>
+      <details class="more020"><summary>Как запустить</summary>
+        <p class="note">Windows 10 или 11, 64 бит (x64). Установка не нужна: распакуйте в короткий путь, названия папок — только на английском, и запустите <code>ProstoCAD.exe</code>. Сборка без подписи: Windows может попросить подтвердить запуск.</p>
+        <p class="note">Настройки она хранит в своей папке: её можно держать рядом с ProstoCAD 0.18.14.</p>
+        <div class="sha"><div><small>SHA-256</small><code>b1d83fd3018b04b7815be9f6370dc4d60c07c70a0cb42b7d146fd69e79662726</code></div>
+          <button class="copy" type="button" data-copy="b1d83fd3018b04b7815be9f6370dc4d60c07c70a0cb42b7d146fd69e79662726" data-ok="Скопировано" aria-label="Копировать SHA-256"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="8.5" y="8.5" width="11.5" height="11.5" rx="2"/><path d="M15.5 8.5V5.5A1.5 1.5 0 0 0 14 4H5.5A1.5 1.5 0 0 0 4 5.5V14a1.5 1.5 0 0 0 1.5 1.5h3"/></svg></button></div>
+      </details>
+    </div>
+  </div>
+</div></div>
 <div class="newsbar"><div class="wrap"><a href="#updates"><span class="tag-new">Новое</span><span class="what"><b>ProstoCAD 0.18.14</b> — Небольшие улучшения и исправления ошибок · <b>ProstoCAD for FreeCAD 0.18.14</b> — Небольшие улучшения и исправления ошибок</span><span class="go">Что изменилось →</span></a></div></div>
-<div class="notice"><div class="wrap"><p>Дорогие пользователи! Вышел ProstoCAD 0.18: эскиз теперь собственный, окна операций новые.<br>Готовится к выпуску новая версия ProstoCAD с полностью переделанным «движком», которая больше не будет привязана к FreeCAD.<br>Исправление ошибок и сопровождение нынешней версии во всех трёх её вариантах (Mac, Windows и дополнение для FreeCAD) продолжаются и будут продолжаться дальше.</p></div></div>
+
 
 <main id="top">
 <div class="hero"><div class="wrap">
   <div class="grid">
     <div>
       <p class="town">A new CAD in town…</p>
-      <p class="mono-kicker">Бесплатно · на движке FreeCAD 1.1.3</p>
+      <p class="mono-kicker">Бесплатно</p>
       <h1>Параметрическая САПР<span>для энтузиастов 3D‑печати.</span></h1>
       <p class="tagline">Просто САПР. Просто результат.</p>
       <p class="equation">ProstoCAD <b class='plus'>+</b> ваша идея = готовая деталь</p>
@@ -60,7 +98,7 @@
         <a class="btn primary" href="#download"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.5v11m0 0-4.5-4.5m4.5 4.5 4.5-4.5M4.5 15.5v3a2 2 0 0 0 2 2h11a2 2 0 0 0 2-2v-3"/></svg>Скачать ProstoCAD<svg class="i chev" viewBox="0 0 24 24" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg></a>
         <a class="btn outline" href="#docs"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 3H6.5A1.5 1.5 0 0 0 5 4.5v15A1.5 1.5 0 0 0 6.5 21h11a1.5 1.5 0 0 0 1.5-1.5V8z"/><path d="M14 3v5h5M8.5 12.5h7M8.5 16h7"/></svg>Документация<svg class="i chev" viewBox="0 0 24 24" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg></a>
       </div>
-      <p class="meta"><span>Версия 0.18.14</span><i></i><span>Бесплатно</span><i></i><span>macOS (Apple Silicon) · Windows x64 · Linux — скоро</span></p>
+      <p class="meta"><span>Версия 0.18.14</span><i></i><span>Бесплатно</span><i></i><span>macOS (Apple Silicon) · Windows x64</span></p>
       <p class="renamed">ProstoCAD — новое имя InnCad Plus.</p>
     </div>
     <div class="window"><div class="bar"><i></i><i></i><i></i></div><div class=""><a class="zoom" href="../img/hero.webp?v=947d2b0a"><img src="../img/hero.webp?v=947d2b0a" alt="Окно ProstoCAD: лента, браузер модели, параметры и деталь" width="1800" height="963" loading="lazy" decoding="async"></a></div></div>
@@ -171,11 +209,9 @@
           <li>macOS 13 Ventura и новее</li><li>Apple Silicon: M1 и новее</li><li>Около 1 ГБ на диске</li><li>С флешки — скоро</li></ul></div></div>
         <div class="osr"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5.1 10.4 4v7.2H3V5.1zm0 13.8 7.4 1.1v-7.1H3v6zm8.2 1.2L21 21.5v-8.6h-9.8v7.2zM11.2 3.9v7.3H21V2.5l-9.8 1.4z"/></svg><div><h3>Windows</h3><ul>
           <li>Windows 10 или 11, 64 бит (x64)</li><li>Около 600 МБ на диске</li><li>Права администратора не нужны</li><li>Запускается прямо с флешки</li></ul></div></div>
-        <div class="osr soon"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill-rule="evenodd" d="M12 2c-2.2 0-3.6 1.8-3.6 4.3 0 1.3.3 2.2-.6 3.6C6.6 11.8 5 14 5 16.6c0 .9.2 1.7.6 2.4-.9.4-1.6 1-1.6 1.6 0 .9 1.6 1.4 3.4 1.4 1 0 1.8-.3 2.3-.8.7.2 1.5.3 2.3.3s1.6-.1 2.3-.3c.5.5 1.3.8 2.3.8 1.8 0 3.4-.5 3.4-1.4 0-.6-.7-1.2-1.6-1.6.4-.7.6-1.5.6-2.4 0-2.6-1.6-4.8-2.8-6.7-.9-1.4-.6-2.3-.6-3.6C15.6 3.8 14.2 2 12 2zm-1.4 3.6c.4 0 .7.5.7 1.1s-.3 1.1-.7 1.1-.7-.5-.7-1.1.3-1.1.7-1.1zm2.8 0c.4 0 .7.5.7 1.1s-.3 1.1-.7 1.1-.7-.5-.7-1.1.3-1.1.7-1.1zM12 8.6c.9 0 1.8.4 1.8.8s-.9 1-1.8 1-1.8-.6-1.8-1 .9-.8 1.8-.8zm0 3c2 0 3.4 2.2 3.4 4.7S14 20 12 20s-3.4-1.2-3.4-3.7S10 11.6 12 11.6z"/></svg><div><h3>Linux <span class="tag-soon">скоро</span></h3><ul>
-          <li>Версия для Linux скоро будет</li></ul></div></div>
       </div>
       <div class="foot">
-        <p>В этой сборке нет: Mac на Intel. Linux — скоро.</p>
+        <p>В этой сборке нет: Mac на Intel.</p>
         <p>Для связи с ИИ (по желанию): Claude Code, Codex, Gemini CLI или Antigravity CLI с вашим собственным аккаунтом.</p>
       </div>
     </div>
@@ -186,7 +222,6 @@
       <div class="tabs" role="tablist">
         <button type="button" role="tab" data-pf="pf-mac">macOS</button>
         <button type="button" role="tab" data-pf="pf-zip">Windows Portable</button>
-        <button type="button" role="tab" data-pf="pf-linux">Linux <span class="tag-soon">скоро</span></button>
       </div>
       <div class="pf" id="pf-mac"><h4>macOS</h4>
         <a class="btn primary" href="https://github.com/Igr11/ProstoCAD-releases/releases/download/v0.18.14/ProstoCAD-0.18.14-macos-arm64.dmg" data-goatcounter-click="download-mac" data-goatcounter-title="ProstoCAD-0.18.14-macos-arm64.dmg"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.5v11m0 0-4.5-4.5m4.5 4.5 4.5-4.5M4.5 15.5v3a2 2 0 0 0 2 2h11a2 2 0 0 0 2-2v-3"/></svg>Скачать для Mac</a>
@@ -199,8 +234,7 @@
         <p class="file">ProstoCAD-0.18.14-windows-x64.zip · 214 MB</p>
         <div class="sha"><div><small>SHA-256</small><code>3f98e09e3ecd8342f6c52403e94afe3ad34ec85f61cf583ba54def2ae3bc143f</code></div>
           <button class="copy" type="button" data-copy="3f98e09e3ecd8342f6c52403e94afe3ad34ec85f61cf583ba54def2ae3bc143f" data-ok="Скопировано" aria-label="Копировать SHA-256"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="8.5" y="8.5" width="11.5" height="11.5" rx="2"/><path d="M15.5 8.5V5.5A1.5 1.5 0 0 0 14 4H5.5A1.5 1.5 0 0 0 4 5.5V14a1.5 1.5 0 0 0 1.5 1.5h3"/></svg></button></div>
-        <p class="note"><b>Установка не нужна. Распакуйте и пользуйтесь.</b> Путь — короткий и без кириллицы, затем запустите <code>ProstoCAD.exe</code>. Работает и прямо с флешки — с флешкой USB 3 так же быстро.</p></div>
-      <div class="pf" id="pf-linux"><h4>Linux</h4><p class="note">Версия для Linux уже в пути. Заходите скоро — а пока ProstoCAD есть для Mac и Windows.</p></div>
+        <p class="note"><b>Установка не нужна. Распакуйте и пользуйтесь.</b> Путь — короткий, названия папок — только на английском, затем запустите <code>ProstoCAD.exe</code>. Работает и прямо с флешки — с флешкой USB 3 так же быстро.</p></div>
       <div class="links">
         <a href="https://github.com/Igr11/ProstoCAD-releases/releases/tag/v0.18.14">Выпуск на GitHub</a>
         <a href="https://github.com/Igr11/ProstoCAD-releases/releases">Все выпуски</a>
@@ -214,12 +248,11 @@
     <div class="boxhead"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M10 3.5a2 2 0 0 1 4 0V5h3.5A1.5 1.5 0 0 1 19 6.5V10h-1.5a2 2 0 0 0 0 4H19v3.5a1.5 1.5 0 0 1-1.5 1.5H14v-1.5a2 2 0 0 0-4 0V19H6.5A1.5 1.5 0 0 1 5 17.5V14h1.5a2 2 0 0 0 0-4H5V6.5A1.5 1.5 0 0 1 6.5 5H10z"/></svg><div><p class="kicker">Для пользователей FreeCAD</p>
       <h3>ProstoCAD for FreeCAD — аддон</h3>
       <p class="slogan">Для тех, кто открыл FreeCAD после многих лет в другой САПР.</p></div></div>
-    <div class="sorry"><p>Просим прощения: несколько дней аддона не было на сайте. В некоторых установках FreeCAD его лента была пустой, а окно дёргалось; причиной оказалось другое дополнение FreeCAD, Nxt, которое перестраивает панели и оформление FreeCAD.<br><b>ProstoCAD for FreeCAD не работает вместе с дополнением Nxt. Чтобы пользоваться аддоном, удалите Nxt (Tools ▸ Addon Manager ▸ Nxt ▸ Uninstall или папку Nxt в папке Mod FreeCAD) и перезапустите FreeCAD.</b></p></div>
+    <div class="sorry"><p><b>ProstoCAD for FreeCAD не работает вместе с дополнением Nxt. Чтобы пользоваться аддоном, удалите Nxt (Tools ▸ Addon Manager ▸ Nxt ▸ Uninstall или папку Nxt в папке Mod FreeCAD) и перезапустите FreeCAD.</b></p></div>
     <div class="addon-body">
       <div>
         <p>Уже стоит FreeCAD 1.1? ProstoCAD for FreeCAD добавляет в него те же параметрические инструменты в виде верстака: ленту, браузер модели, диалоги фич, сборки. Бесплатно, файлы остаются обычными .FCStd. Инструменты STL и Connect AI есть только в ProstoCAD.</p>
         <p class="back">Одна кнопка — <b>Return to FreeCAD</b> — и вы возвращаетесь в родной FreeCAD.</p>
-        <a class="new-note" href="#gears"><img src="../img/gears_addon.webp?v=58e76195" alt="Пара шестерён, сделанная Spur Gears" width="600" height="396" loading="lazy" decoding="async"><span><span class="tag-new">Наконец-то</span>Шестерни и червячные передачи теперь есть и в аддоне, с версии 0.11.</span></a>
         <p class="note">FreeCAD 1.1 (проверено на 1.1.3) · macOS на Apple Silicon или Windows 10 / 11 x64</p>
         <p class="note">Mac: установка через Addon Manager во FreeCAD, шаги — в README.txt внутри ZIP. Windows: распакуйте и запустите <code>install.bat</code>.</p>
       </div>
@@ -337,6 +370,40 @@
       <h2>Оси, за которые удобно хвататься</h2>
       <ul class="ticks"><li>У каждого тела вращения и отверстия — <b>ось</b> светлой осевой линией</li><li>Mate, Flush, Insert, Cylindrical, Parallel берут ось щелчком</li><li>Make Assembly сохраняет имена деталей</li></ul>
     </div>
+  </div>
+</div></section>
+
+<section class="alt" id="fasteners020"><div class="wrap">
+  <div class="row">
+    <div class="shot"><a class="zoom" href="../img/fasteners_020.webp?v=e0e52b37"><img src="../img/fasteners_020.webp?v=e0e52b37" alt="Окно Fasteners: список головок болтов с картинкой выбранного болта" width="1200" height="727" loading="lazy" decoding="async"></a></div>
+    <div class="text">
+      <p class="kicker">ProstoCAD 0.20 · Сборка ▸ Fasteners</p>
+      <h2>Крепёж, который сам подбирается по отверстию</h2>
+      <ul class="ticks"><li>Щёлкните отверстие — или сразу несколько: размер, головка и длина подбираются по отверстию и по деталям, через которые оно проходит</li><li>Резьба в следующей детали находится сама: болт подбирается под неё, гайка не ставится</li><li><b>ISO, DIN, GOST, ASME</b>: головки под шестигранник, шестигранные, потайные и полукруглые; гайки и шайбы</li><li>Каждая головка в списке показывает картинку и размеры ещё до выбора</li><li>Крепёж попадает в дерево сборки и в спецификацию чертежа</li></ul>
+    </div>
+  </div>
+</div></section>
+
+<section id="stl2step"><div class="wrap">
+  <div class="head">
+    <p class="kicker">ProstoCAD 0.20 · STL → STEP</p>
+    <h2>STL в STEP за два шага, с доводкой Fit Surface</h2>
+    <p>Возможно, лучшая конвертация STL в STEP среди бесплатных САПР. Без ИИ: программа делает это сама, а Fit Surface позволяет довести любой участок вручную, полуавтоматически.</p>
+  </div>
+  <div class="cards3">
+    <div class="box card"><div class="shot"><a class="zoom" href="../img/stl2_1.webp?v=87d128c4"><img src="../img/stl2_1.webp?v=87d128c4" alt="Smooth нашёл поверхности: каждая своим цветом" width="1000" height="625" loading="lazy" decoding="async"></a></div><div class="body"><h3>1 · STL → STEP, затем Smooth</h3>
+      <p>STL → STEP делает из сетки твёрдое тело из её треугольников. Затем Smooth ищет, какие поверхности за ними стоят, — плоскости, цилиндры, конусы, сферы, тела вращения — и отмечает каждую найденную поверхность своим цветом.</p></div></div>
+    <div class="box card"><div class="shot"><a class="zoom" href="../img/stl2_2.webp?v=a896b330"><img src="../img/stl2_2.webp?v=a896b330" alt="Smooth в работе: зелёное уже гладкое" width="1000" height="625" loading="lazy" decoding="async"></a></div><div class="body"><h3>2 · Зелёное — уже гладкое</h3>
+      <p>Поверхность за поверхностью треугольники заменяются настоящими гладкими гранями — такие участки становятся зелёными. Цветное и серое ещё ждёт своей очереди.</p></div></div>
+    <div class="box card"><div class="shot"><a class="zoom" href="../img/stl2_3.webp?v=83cd9dd6"><img src="../img/stl2_3.webp?v=83cd9dd6" alt="Smooth работает в фоне" width="1000" height="625" loading="lazy" decoding="async"></a></div><div class="body"><h3>Работает в фоне</h3>
+      <p>На большой детали Smooth занимает время, поэтому идёт в фоне: строка состояния показывает, какая поверхность строится, а вы пока работаете в других вкладках.</p></div></div>
+    <div class="box card"><div class="shot"><a class="zoom" href="../img/stl2_4.webp?v=aa324310"><img src="../img/stl2_4.webp?v=aa324310" alt="Результат: тело из гладких граней" width="1000" height="625" loading="lazy" decoding="async"></a></div><div class="body"><h3>Результат</h3>
+      <p>331 гладкая грань вместо 25 731 треугольника; объём совпадает с точностью 0,02 %. Настоящее тело, готовое к экспорту в STEP.</p></div></div>
+    <div class="box card"><div class="shot"><a class="zoom" href="../img/stl2_5.webp?v=9a9a6a39"><img src="../img/stl2_5.webp?v=9a9a6a39" alt="Fit Surface: отмеченный участок становится одной точной поверхностью" width="1000" height="625" loading="lazy" decoding="async"></a></div><div class="body"><h3>3 · Fit Surface, если нужно</h3>
+      <p>Чтобы «отполировать» участок, щёлкните по нему или закрасьте его кистью: программа подберёт поверхность — плоскость, цилиндр, конус, сферу, тор и другие — и покажет, насколько она отходит от треугольников. OK встраивает её в тело.</p></div></div>
+    <div class="box card stl2-go"><div class="body"><h3>Попробуйте на своём STL</h3>
+      <p>Всё это есть в экспериментальном ProstoCAD 0.20 для Windows: Tools ▸ STL.</p>
+      <p><a href="#v020">Скачать ProstoCAD 0.20 ↑</a></p></div></div>
   </div>
 </div></section>
 
@@ -580,7 +647,7 @@
         <details id="faq-mac"><summary>macOS пишет, что не может проверить программу</summary>
           <p>Тестовая сборка не заверена (notarized) в Apple. Нажмите <b>Готово</b> (не «Переместить в Корзину»), откройте <b>Системные настройки ▸ Конфиденциальность и безопасность</b>, у строки «InnCadPlus заблокирована…» нажмите <b>Всё равно открыть</b> и подтвердите паролем. Это нужно один раз.</p>
           <p>В macOS 13 и 14 то же делает правый щелчок по программе ▸ Открыть. Или в Терминале: <code>xattr -dr com.apple.quarantine /Applications/ProstoCAD.app</code></p></details>
-        <details><summary>Работает ли на Mac с Intel или в Linux?</summary><p>Linux: версия скоро будет. Mac на Intel: в этой сборке нет. Сейчас ProstoCAD работает на Mac с Apple Silicon (M1 и новее, macOS 13 и новее) и на Windows 10 / 11 x64.</p></details>
+        <details><summary>Работает ли на Mac с Intel или в Linux?</summary><p>Mac на Intel и Linux: в этой сборке нет. Сейчас ProstoCAD работает на Mac с Apple Silicon (M1 и новее, macOS 13 и новее) и на Windows 10 / 11 x64.</p></details>
         <details><summary>Какие форматы файлов он читает и пишет?</summary><p>Открывает файлы FreeCAD (.FCStd), STEP и STL; импортирует IGES, OBJ и картинки JPG / PNG / BMP как подложку; экспортирует STEP (точные тела) и STL (с ползунком точности для слайсеров).</p></details>
         <details><summary>Откроет ли мои файлы FreeCAD?</summary><p>Да. Деталь — это тело PartDesign, эскиз — эскиз Sketcher, сборка — на собственных соединениях FreeCAD: обычные файлы .FCStd. И ProstoCAD открывает файлы, сделанные в FreeCAD.</p></details>
         <details><summary>Что нужно для ИИ?</summary><p>Программа ИИ для командной строки с вашим собственным аккаунтом: Claude Code, Codex, Gemini CLI или Antigravity CLI. Connect AI ставит выбранную одной кнопкой. AI Link слушает только ваш компьютер и только программы с ключом ProstoCAD; выключите его — и никакой ИИ до ProstoCAD не доберётся.</p></details>
@@ -614,6 +681,6 @@
 </div></footer>
 
 <dialog id="lb"><img alt=""></dialog>
-<script src="../app.js?v=86315c61" defer></script>
+<script src="../app.js?v=14e104de" defer></script>
 </body>
 </html>

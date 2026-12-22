@@ -38,7 +38,7 @@
   }
   tabs.forEach(function (t) { t.addEventListener("click", function () { pick(t.dataset.pf); }); });
   var ua = navigator.userAgent;
-  pick(/Windows/i.test(ua) ? "pf-zip" : /Linux/i.test(ua) && !/Android/i.test(ua) ? "pf-linux" : "pf-mac");
+  pick(/Windows/i.test(ua) ? "pf-zip" : "pf-mac");
 })();
 
 // Small tab sets ([data-tabs]): the visitor's system first.

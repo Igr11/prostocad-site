@@ -465,3 +465,45 @@ dialog#lb img { max-width: 96vw; max-height: 94vh; object-fit: contain; border-r
 .sorry { margin: 16px 24px 0; padding: 12px 16px; border-radius: 10px; background: rgba(26, 140, 255, 0.10); border: 1px solid rgba(26, 140, 255, 0.28); }
 .sorry p { margin: 0; font-size: 15px; line-height: 1.55; color: var(--text); }
 .sorry b { display: block; margin-top: 8px; font-size: 17px; font-weight: 800; }
+
+/* ProstoCAD 0.20, the experimental build */
+.newver { margin-top: 18px; padding-bottom: 24px; border: 1px dashed var(--line); }
+.newver .kicker { color: #e0a030; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; font-size: 12px; }
+.newver .boxhead h3 { margin-top: 4px; }
+.newver .warn { border-left: 3px solid #e0a030; padding: 8px 12px; background: rgba(224, 160, 48, 0.10); border-radius: 6px; }
+.newver .sha { margin-top: 14px; }
+.newver .lbl { margin-top: 14px; font-weight: 700; }
+.newver .newlist { margin: 6px 0 4px 20px; }
+.newver .newlist li { margin: 3px 0; }
+
+.topver { padding: 18px 0 6px; }
+.topver .newver { margin-top: 0; border-style: solid; border-color: rgba(224, 160, 48, 0.55); }
+
+.topver .boxhead { align-items: center; flex-wrap: wrap; padding-top: 18px; }
+.topver .boxhead > div:first-of-type { flex: 1 1 320px; }
+.topver .topdl { flex: 0 1 300px; }
+.topver .topdl .note { margin-top: 6px; font-size: 13px; color: var(--muted); }
+.topver .topbody { padding: 12px 24px 0 64px; }
+.topver .newver { padding-bottom: 18px; }
+.more020 { margin-top: 10px; }
+.more020 summary { cursor: pointer; color: var(--blue2); font-size: 14.5px; width: fit-content; }
+.more020 summary:hover { color: #fff; }
+.more020[open] summary { margin-bottom: 6px; }
+@media (max-width: 700px) { .topver .topbody { padding-left: 24px; } .topver .topdl { flex-basis: 100%; } }
+
+.topver .newlist { columns: 2; column-gap: 36px; margin-left: 18px; }
+.topver .newlist li { break-inside: avoid; }
+.topver .lbl { margin-top: 12px; }
+@media (max-width: 700px) { .topver .newlist { columns: 1; } }
+
+.topver .newlist { padding-left: 18px; margin-left: 0; }
+
+.stl2-go { justify-content: center; border-style: dashed; }
+.stl2-go .body a { color: var(--blue2); font-weight: 600; }
+
+.tip020 { margin-top: 12px; padding: 8px 12px; border-left: 3px solid var(--blue); background: rgba(26, 140, 255, 0.10); border-radius: 6px; font-size: 15px; }
+
+.rib020 { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin-top: 12px; max-width: 760px; }
+.rib020 figure { margin: 0; }
+.rib020 figcaption { font-size: 13.5px; color: var(--muted); margin-top: 6px; }
+@media (max-width: 700px) { .rib020 { grid-template-columns: 1fr; } }
